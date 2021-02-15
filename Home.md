@@ -4,6 +4,6 @@ Software Product Line Engineering Industrial case implementation and validation 
 
 ## Links
 
-* [Variamos/Site](https://variamos.eastus.azurecontainer.io)
-* [Variamos Web/Site](https://variamos-web.eastus.azurecontainer.io)
+* [Variamos/Site](http://variamos.eastus.azurecontainer.io/#/)
+* [Variamos Web/Site](http://variamos-web.eastus.azurecontainer.io/#/)
 
